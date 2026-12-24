@@ -11,6 +11,6 @@ import ru.koroche.practice.test.cicd.service.MessageService
 class MessageController(
     private val messageService: MessageService,
 ) {
-    @GetMapping
+    @GetMapping(produces = ["application/json; charset=UTF-8"])
     fun getAll(): MessagesResponse = messageService.getAll()
 }
