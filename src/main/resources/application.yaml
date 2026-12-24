@@ -1,6 +1,11 @@
 spring:
   application:
     name: koroche-cicd
+  http:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
   datasource:
     url: ${DB_URL:jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:testdb}}
     username: ${DB_USERNAME:testuser}
